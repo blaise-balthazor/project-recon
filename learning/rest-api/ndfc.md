@@ -2,7 +2,7 @@
 
 I am using Cisco DevNet to learn about REST APIs. I am choosing to do it this way as I am preparing to take my CCNA in February.
 
-All of the knowledge I gain will be based off of the Labs, Learning, and Modules on NetDev.
+All of the knowledge I gain will be based off of the Labs, Learning, and Modules on DevNet.
 
 # Nexus Dashboard Fabric Controller
 
